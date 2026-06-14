@@ -1,0 +1,137 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\C# withvs\\practice1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1BBBFB6F-D566-428E-9863-FBA6F935831F}|practice1\\practice1.csproj|d:\\c# withvs\\practice1\\practice1\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{1BBBFB6F-D566-428E-9863-FBA6F935831F}|practice1\\practice1.csproj|solutionrelative:practice1\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BBBFB6F-D566-428E-9863-FBA6F935831F}|practice1\\practice1.csproj|d:\\c# withvs\\practice1\\practice1\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{1BBBFB6F-D566-428E-9863-FBA6F935831F}|practice1\\practice1.csproj|solutionrelative:practice1\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BBBFB6F-D566-428E-9863-FBA6F935831F}|practice1\\practice1.csproj|d:\\c# withvs\\practice1\\practice1\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{1BBBFB6F-D566-428E-9863-FBA6F935831F}|practice1\\practice1.csproj|solutionrelative:practice1\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BBBFB6F-D566-428E-9863-FBA6F935831F}|practice1\\practice1.csproj|d:\\c# withvs\\practice1\\practice1\\styles\\page.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{1BBBFB6F-D566-428E-9863-FBA6F935831F}|practice1\\practice1.csproj|solutionrelative:practice1\\styles\\page.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BBBFB6F-D566-428E-9863-FBA6F935831F}|practice1\\practice1.csproj|d:\\c# withvs\\practice1\\practice1\\view\\orders.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{1BBBFB6F-D566-428E-9863-FBA6F935831F}|practice1\\practice1.csproj|solutionrelative:practice1\\view\\orders.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BBBFB6F-D566-428E-9863-FBA6F935831F}|practice1\\practice1.csproj|d:\\c# withvs\\practice1\\practice1\\view\\customers.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{1BBBFB6F-D566-428E-9863-FBA6F935831F}|practice1\\practice1.csproj|solutionrelative:practice1\\view\\customers.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BBBFB6F-D566-428E-9863-FBA6F935831F}|practice1\\practice1.csproj|d:\\c# withvs\\practice1\\practice1\\utilities\\datatemplate.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{1BBBFB6F-D566-428E-9863-FBA6F935831F}|practice1\\practice1.csproj|solutionrelative:practice1\\utilities\\datatemplate.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "D:\\C# withvs\\practice1\\practice1\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "practice1\\MainWindow.xaml",
+              "ToolTip": "D:\\C# withvs\\practice1\\practice1\\MainWindow.xaml",
+              "RelativeToolTip": "practice1\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-14T15:08:14.744Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "App.xaml",
+              "DocumentMoniker": "D:\\C# withvs\\practice1\\practice1\\App.xaml",
+              "RelativeDocumentMoniker": "practice1\\App.xaml",
+              "ToolTip": "D:\\C# withvs\\practice1\\practice1\\App.xaml",
+              "RelativeToolTip": "practice1\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-14T14:22:01.815Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "app.config",
+              "DocumentMoniker": "D:\\C# withvs\\practice1\\practice1\\app.config",
+              "RelativeDocumentMoniker": "practice1\\app.config",
+              "ToolTip": "D:\\C# withvs\\practice1\\practice1\\app.config",
+              "RelativeToolTip": "practice1\\app.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-06-14T15:47:53.613Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DataTemplate.xaml",
+              "DocumentMoniker": "D:\\C# withvs\\practice1\\practice1\\Utilities\\DataTemplate.xaml",
+              "RelativeDocumentMoniker": "practice1\\Utilities\\DataTemplate.xaml",
+              "ToolTip": "D:\\C# withvs\\practice1\\practice1\\Utilities\\DataTemplate.xaml",
+              "RelativeToolTip": "practice1\\Utilities\\DataTemplate.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-14T14:22:08.989Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Page.xaml",
+              "DocumentMoniker": "D:\\C# withvs\\practice1\\practice1\\Styles\\Page.xaml",
+              "RelativeDocumentMoniker": "practice1\\Styles\\Page.xaml",
+              "ToolTip": "D:\\C# withvs\\practice1\\practice1\\Styles\\Page.xaml",
+              "RelativeToolTip": "practice1\\Styles\\Page.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-14T14:19:07.353Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Customers.xaml",
+              "DocumentMoniker": "D:\\C# withvs\\practice1\\practice1\\View\\Customers.xaml",
+              "RelativeDocumentMoniker": "practice1\\View\\Customers.xaml",
+              "ToolTip": "D:\\C# withvs\\practice1\\practice1\\View\\Customers.xaml",
+              "RelativeToolTip": "practice1\\View\\Customers.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-14T14:05:36.087Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Orders.xaml",
+              "DocumentMoniker": "D:\\C# withvs\\practice1\\practice1\\View\\Orders.xaml",
+              "RelativeDocumentMoniker": "practice1\\View\\Orders.xaml",
+              "ToolTip": "D:\\C# withvs\\practice1\\practice1\\View\\Orders.xaml",
+              "RelativeToolTip": "practice1\\View\\Orders.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-14T13:58:41.247Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
